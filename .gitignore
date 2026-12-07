@@ -1,0 +1,19 @@
+# 本地个人配置与导出的记录（包含隐私信息，禁止提交）
+*.local.json
+*.csv
+*.xlsx
+
+# 环境变量与密钥
+.env
+.env.*
+
+# Antigravity 临时工作目录
+geminiwork/
+*.tmp
+*.log
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

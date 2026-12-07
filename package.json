@@ -1,0 +1,22 @@
+{
+  "name": "job-hunter-userscript",
+  "version": "2.3.0",
+  "private": true,
+  "description": "Tampermonkey userscript suite for BOSS Zhipin, 51job, and Zhilian with human-like pacing and cross-platform config sync.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GuiDI-666/job-hunter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GuiDI-666/job-hunter/issues"
+  },
+  "homepage": "https://github.com/GuiDI-666/job-hunter#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "lint": "node --check userscript/job-hunter.user.js && node --check userscript/job-hunter-51job.user.js && node --check userscript/job-hunter-zhilian.user.js",
+    "test": "node --test tests/userscript.test.mjs"
+  }
+}
